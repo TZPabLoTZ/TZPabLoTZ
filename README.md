@@ -1,4 +1,4 @@
-<p><img src="./assets/capa.svg" width="100%" alt="Faço app que confere antes de acreditar. Pablo Henrique, desenvolvedor mobile e web."></p>
+<p><img src="./assets/capa.svg" width="100%" alt="Pablo Henrique. Farm de código. Carry de produto. Cena em pixel art de um dev caminhando à noite até o Commit e Café"></p>
 
 Sou o Pablo, desenvolvedor na [Strawti](https://strawti.com.br) desde 2020. Faço o app em Flutter, o painel em React ou Next.js e o banco em Supabase ou Firebase.
 
@@ -10,7 +10,7 @@ Desde 2024 foram mais de 1.800 commits em 38 repositórios, quase todos privados
 
 ## Projetos meus
 
-### Painel de preços para TV
+### Vitrio, painel de preços para TV
 
 <p><img src="./assets/painel-tv.webp" width="100%" alt="Quadro de preços de bebidas em uma TV, ao lado do app de celular que edita os mesmos preços"></p>
 
@@ -26,6 +26,26 @@ Livro-caixa para pequeno negócio. Cada venda é gravada primeiro no aparelho e 
 
 Flutter, Bloc, Drift, Supabase
 
+### Loja de carnes em 3D
+
+<p><img src="./assets/loja-3d.webp" width="100%" alt="Duas cenas do site: picanha sendo fatiada por uma faca e a mesma peça na grelha"></p>
+
+Site de pedidos para o chef churrasqueiro Denilson.B. Conforme a página rola, a picanha é fatiada, recebe sal e vai para a brasa. O cliente monta o pedido por quilo em uma balança de açougue, também em 3D, e o próprio site gera o código Pix com o valor e o número do pedido. A loja ainda está em teste.
+
+Three.js, JavaScript, Firebase Hosting
+
+### Vibe Coding
+
+RPG de celular sobre a vida de um dev, na linha de Stardew Valley. Para ganhar dinheiro, você completa e conserta código Flutter de verdade. A cidade tem 16 lugares, e a capa desta página saiu de lá. Ainda é um protótipo.
+
+Flutter, Flame
+
+### Varanda, ponto e estoque
+
+Relógio de ponto em que a hora vem do banco de dados, nunca do computador da loja. Depois de gravada, a batida não pode ser editada nem com a chave de administrador: um trigger do Postgres recusa. A correção entra como registro novo, com autor e justificativa.
+
+React, TypeScript, Supabase
+
 ### Gastos de Mercado
 
 A foto do cupom vira uma lista de compras com preço. A IA lê, e o código refaz a conta: quantidade vezes preço, descontos, soma dos itens e dígito do código de barras. Quando a cota de um modelo acaba, a função passa para o próximo, até o sétimo.
@@ -38,11 +58,17 @@ Lê o chat na tela e traduz do russo para o português. Várias letras são igua
 
 Python, Tesseract
 
-### Ponto e Estoque
+### Dota Mentor
 
-Relógio de ponto em que a hora vem do banco de dados, nunca do computador da loja. Depois de gravada, a batida não pode ser editada nem com a chave de administrador: um trigger do Postgres recusa. A correção entra como registro novo, com autor e justificativa.
+Você informa o Steam ID e ele puxa suas últimas partidas. Compara farm, mortes e dano com uma referência para o seu rank, mostra o que muda entre as vitórias e as derrotas e fecha com uma meta para a semana. Dá para baixar em PDF. É um protótipo.
 
-React, TypeScript, Supabase
+Next.js, Supabase, OpenDota
+
+### BellaMesa
+
+Rede social para quem gosta de montar mesa posta. Tem feed, stories, conversa em tempo real, cursos e painéis para salvar ideias, com app para Android e iPhone.
+
+React, TypeScript, Capacitor, Supabase
 
 ### Bastion
 
