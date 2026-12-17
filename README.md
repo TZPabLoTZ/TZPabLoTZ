@@ -1,92 +1,74 @@
-<div align="center">
+<p><img src="./assets/capa.svg" width="100%" alt="Faço app que confere antes de acreditar. Pablo Henrique, desenvolvedor mobile e web."></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=7C3AED&center=true&vCenter=true&random=false&width=600&lines=Oi%2C+sou+o+Pablo;Flutter+%26+Desenvolvedor+Mobile;Criando+apps+que+fazem+sentido" alt="Typing SVG" />
+Sou o Pablo, desenvolvedor na [Strawti](https://strawti.com.br) desde 2020. Faço o app em Flutter, o painel em React ou Next.js e o banco em Supabase ou Firebase.
 
-<br/>
+Desde 2024 foram mais de 1.800 commits em 38 repositórios, quase todos privados, a maioria de clientes. Aqui está a parte que posso contar.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TZPabLoTZ)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TZPabLoTZ)
+<!-- CONTATO: ponha seu e-mail abaixo e apague esta linha e a última deste bloco
+**Fale comigo:** [seuemail@exemplo.com](mailto:seuemail@exemplo.com)
+-->
 
-</div>
+## Projetos meus
 
----
+### Painel de preços para TV
 
-### 👨‍💻 Sobre Mim
+<p><img src="./assets/painel-tv.webp" width="100%" alt="Quadro de preços de bebidas em uma TV, ao lado do app de celular que edita os mesmos preços"></p>
 
-```dart
-class PablinDev extends FlutterDeveloper {
-  final String nome        = "Pablo";
-  final String foco        = "Apps Mobile & Multiplataforma";
-  final List<String> stack = ["Flutter", "Dart", "Supabase", "Firebase"];
-  final String status      = "Buildando produtos reais — do MVP ao deploy 🚀";
-  final String hobby       = "Dota 2 — farm de ouro e de código ⚔️";
+O dono muda o preço no celular e a TV do balcão atualiza em até 10 segundos. O app encontra as TVs LG e Samsung no Wi-Fi e abre o painel nelas, sem pendrive e sem aparelho extra. A versão em 3D travava o navegador da TV, então a que vai ao ar usa só animação em CSS.
 
-  String get lema => "Farm de código. Carry de produto.";
-}
-```
+Flutter, Firebase Realtime Database, webOS, Tizen
 
-- 📱 **Desenvolvedor Flutter** com foco em produtos mobile reais e escaláveis
-- 🏙️ Construindo o **Município Na Mão** — civic-tech para gestão pública local
-- 🚀 Já trabalhei em apps de mobilidade, delivery, CRM, eventos, fitness e edtech
-- 🌱 Sempre testando padrões mais limpos para arquitetura Flutter
-- ⚔️ Jogador de Dota 2 nas horas vagas — offlaner nato, aguentando pressão desde o nível 1
+### Tá Anotado, caixa e fiado
 
----
+<p><img src="./assets/ta-anotado.webp" width="100%" alt="Quatro telas do app: lista de quem deve, conta de um cliente, cobrança pelo WhatsApp e registro de pagamento"></p>
 
-### 🛠️ Tecnologias
+Livro-caixa para pequeno negócio. Cada venda é gravada primeiro no aparelho e sobe para a nuvem depois, então nada se perde quando a internet cai. Quando o cliente paga o fiado, a dívida baixa e o dinheiro entra no caixa numa ação só, e apagar o pagamento desfaz os dois lados. São mais de 400 testes automatizados.
 
-<div align="center">
+Flutter, Bloc, Drift, Supabase
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+### Gastos de Mercado
 
-</div>
+A foto do cupom vira uma lista de compras com preço. A IA lê, e o código refaz a conta: quantidade vezes preço, descontos, soma dos itens e dígito do código de barras. Quando a cota de um modelo acaba, a função passa para o próximo, até o sétimo.
 
----
+JavaScript, Supabase Edge Functions, Gemini
 
-### 📊 Estatísticas do GitHub
+### Tradutor do chat do Dota 2
 
-<div align="center">
+Lê o chat na tela e traduz do russo para o português. Várias letras são iguais nos dois alfabetos, e por isso "мид" saía como "mug". Resolvi lendo a tela duas vezes, uma em cada idioma, e escolhendo a melhor leitura linha por linha. Tudo roda fora do jogo.
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=TZPabLoTZ&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&locale=pt-br"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TZPabLoTZ&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=pt-br"/>
+Python, Tesseract
 
-</div>
+### Ponto e Estoque
 
-<div align="center">
+Relógio de ponto em que a hora vem do banco de dados, nunca do computador da loja. Depois de gravada, a batida não pode ser editada nem com a chave de administrador: um trigger do Postgres recusa. A correção entra como registro novo, com autor e justificativa.
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=TZPabLoTZ&theme=tokyonight&hide_border=true&locale=pt_BR)](https://git.io/streak-stats)
+React, TypeScript, Supabase
 
-</div>
+### Bastion
 
----
+Cofre de arquivos para computador, sem servidor. Cada arquivo tem a própria chave AES-256-GCM, e a chave mestra sai da senha com Argon2id. Ainda está em construção.
 
-### 📈 Atividade
+Rust, Tauri, React
 
-<div align="center">
+## Trabalho para clientes
 
-[![Gráfico de Atividade](https://github-readme-activity-graph.vercel.app/graph?username=TZPabLoTZ&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+Sem código e sem nome quando o projeto não é público.
 
-</div>
+| Área                                 | O que eu faço                                                                                                                                                                                                                                                  |
+| :------------------------------------ | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Mobilidade**                  | App de corridas para motorista e passageiro, com corrida em tempo real e servidor de rotas próprio (OSRM). Com o endereço do mapa errado, o servidor baixava uma página HTML e quebrava. Agora a instalação confere a assinatura do arquivo antes de usar. |
+| **Transporte de funcionários** | Em equipe, no app, no painel e nas funções do banco. Fiz o lembrete de viagem e o bônus mensal dos motoristas.                                                                                                                                               |
+| **Entregas**                    | App e painel que ligam quem precisa enviar a quem já vai viajar. Sou o autor da maior parte dos dois.                                                                                                                                                          |
+| **Eventos**                     | App [Festit](https://github.com/TZPabLoTZ/TZPabLoTZ.github.io), com convites e confirmação de presença. Sou o principal autor do código.                                                                                                                     |
+| **Cidades**                     | Município Na Mão, app e painel que ligam o morador à prefeitura. Feito em React com Capacitor.                                                                                                                                                               |
 
----
+## Com o que eu trabalho
 
-### 📌 Projeto em Destaque
+**App:** Flutter, Dart, GetX, Bloc, Capacitor
+**Web:** React, Next.js, TypeScript, Tailwind
+**Banco e backend:** Supabase (Postgres, RLS, Edge Functions), Firebase, Node.js
+**Entrega:** Docker, GitHub Actions, Google Play, App Store
 
-> **[Município Na Mão](https://github.com/TZPabLoTZ)** — Plataforma civic-tech que conecta cidadãos aos serviços da gestão municipal. Desenvolvida com Flutter (mobile) + React (painel web) + Supabase.
+Uso o Claude Code no dia a dia. Nos projetos maiores, um `CLAUDE.md` diz o que o agente não pode fazer, como rodar commit ou escrever no banco de produção.
 
----
-
-<div align="center">
-
-![Visualizações do Perfil](https://komarev.com/ghpvc/?username=TZPabLoTZ&color=7C3AED&style=flat-square&label=Visualiza%C3%A7%C3%B5es+do+Perfil)
-
-*"Farm de código. Carry de produto."*
-
-</div>
+Fora do código, jogo Dota 2 de offlaner.
